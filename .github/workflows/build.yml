@@ -22,7 +22,9 @@ jobs:
         uses: quarto-dev/quarto-actions/setup@v2
 
       - name: Install TinyTeX
-        run: quarto install tinytex
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: quarto install tinytex --no-prompt
 
       - name: Render PDF report
         run: quarto render projekt.ipynb --to pdf
