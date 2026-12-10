@@ -1,0 +1,4 @@
+PyMPDATA
+numpy
+matplotlib
+jupyter
